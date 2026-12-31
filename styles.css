@@ -1,0 +1,18 @@
+/* Built by @frenkiofficial — https://github.com/frenkiofficial */
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f7f4ec;color:#1e293b}
+header{display:flex;justify-content:space-between;gap:24px;align-items:flex-start;padding:32px clamp(18px,4vw,48px) 8px;flex-wrap:wrap}
+h1{margin:0;font-size:clamp(28px,4vw,42px);letter-spacing:-.03em}header p{color:#5b6572;max-width:740px;line-height:1.55}
+button{border:1px solid #d8dde3;background:#fff;padding:10px 14px;border-radius:999px;cursor:pointer;font-weight:600}button:hover{border-color:#9aa5b1}
+button.primary{background:#b45309;color:#fff;border-color:#b45309}.actions{display:flex;gap:8px;flex-wrap:wrap;padding-top:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;padding:18px clamp(18px,4vw,48px)}
+.card,.panel{background:#fff;border:1px solid #e3e8ee;border-radius:18px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+.card span{color:#6b7684;font-size:13px}.card strong{display:block;font-size:26px;margin-top:6px}
+.toolbar{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:0 clamp(18px,4vw,48px) 14px}
+#filters{display:flex;gap:8px;flex-wrap:wrap}#filters button.active{background:#b45309;color:#fff;border-color:#b45309}
+input[type=search]{padding:11px 14px;border:1px solid #d8dde3;border-radius:999px;min-width:260px}
+main{display:grid;grid-template-columns:1.6fr 1fr;gap:14px;padding:0 clamp(18px,4vw,48px) 24px}@media(max-width:860px){main{grid-template-columns:1fr}}
+.row{display:flex;justify-content:space-between;gap:12px;padding:13px 10px;border-bottom:1px solid #eef1f4;cursor:pointer;border-radius:10px}.row:hover,.row.sel{background:#fdf3e3}
+.badge{display:inline-block;padding:3px 9px;border-radius:999px;background:#fdf3e3;font-size:12px;font-weight:700}.meta{color:#6b7684;font-size:14px;line-height:1.5}
+.note{color:#b45309;font-weight:700;min-height:20px}footer{text-align:center;padding:22px;color:#6b7684}footer a{color:#1e293b;font-weight:700}
+.kv{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid #f0f3f6}.kv strong{text-align:right}.detail-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.bar{height:8px;background:#e8edf2;border-radius:999px;overflow:hidden;margin-top:8px}.bar i{display:block;height:100%;background:#b45309}

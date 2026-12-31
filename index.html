@@ -1,0 +1,19 @@
+<!-- Built by @frenkiofficial — https://github.com/frenkiofficial -->
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxi Fleet Dispatch</title><link rel="stylesheet" href="styles.css"></head><body>
+<header><div><h1>Taxi Fleet Dispatch</h1><p>CityCab dispatch board — today's trips by pickup time, which driver and vehicle is on each one, who is still waiting for a car, and what the day's fares add up to. Click any trip to move it forward.</p></div>
+<div class="actions"><button class="primary" id="addBtn">Add sample trip</button><button id="resetBtn">Reset demo</button></div></header>
+<section class="stats">
+<div class="card"><span>Trips today</span><strong id="statTrips">–</strong></div>
+<div class="card"><span>Waiting for a car</span><strong id="statWaiting">–</strong></div>
+<div class="card"><span>Active (assigned + en route)</span><strong id="statActive">–</strong></div>
+<div class="card"><span>Completed</span><strong id="statDone">–</strong></div>
+<div class="card"><span>Booked fares</span><strong id="statRevenue">–</strong></div></section>
+<section class="toolbar"><div id="filters"></div><input id="search" type="search" placeholder="Search passenger, driver, vehicle, or place…"></section>
+<main>
+<section class="panel"><h2>Today's trips</h2><p class="meta" id="listMeta"></p><div id="list"></div></section>
+<section><aside class="panel"><h2 id="detailTitle">Trip detail</h2><div id="detail"></div><p id="note" class="note"></p></aside>
+<aside class="panel"><h2>How fares work here</h2><p class="meta">Every fare is a $4.00 flag fall plus $1.60 per kilometre, so a 10 km trip is $20.00 before any waiting time. Trips move Waiting → Assigned → En route → Completed; assigning a waiting trip puts the next free driver on it.</p></aside></section>
+</main>
+<footer>Built by <a href="https://github.com/frenkiofficial">@frenkiofficial</a></footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
